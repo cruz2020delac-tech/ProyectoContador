@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(219, 41, 56);
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+}
+
+h3 {
+    margin: 20px 0 10px 0;
+    font-size: 22px;
+    font-weight: normal;
+}
+
+input[type="range"] {
+    width: 80%;
+    height: 5px;
+    -webkit-appearance: none;
+    background: #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #4a4aff;
+    cursor: pointer;
+}
+
+div[id$="Value"] {
+    margin-top: 8px;
+    font-size: 20px;
+}
